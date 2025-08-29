@@ -1,0 +1,70 @@
+
+    :root {
+      $brand: #7c5cff;
+      $brand2: #00e0ff;
+      $text: #e6e8ee;
+      $muted: #a5adbd;
+      $bg: #0f1115;
+      $surface: #12151c;
+
+      // Example variable exposure
+      --brand: #{$brand};
+      --brand-2: #{$brand2};
+      --text: #{$text};
+      --muted: #{$muted};
+      --bg: #{$bg};
+      --surface: #{$surface};
+      --ring: rgba(124, 92, 255, .35);
+      --shadow: 0 10px 30px rgba(0,0,0,.35);
+      --radius-xl: 24px;
+      --radius-lg: 16px;
+      --radius-md: 12px;
+      --max-w: 1200px;
+      --pad-x: clamp(16px, 4vw, 32px);
+    }
+
+    header.nav {
+        position: absolute; /* overlay hero */
+        left: 0;
+        right: 0;
+        top: 0;
+        z-index: 80;
+        background: transparent;
+        border-bottom: none;
+        padding: 16px 0;
+        display: flex;
+        justify-content: center; /* center nav items */
+    }
+
+    .nav-links {
+        display: flex;
+        gap: 100px; /* space between HOME, ABOUT, TERMS */
+    }
+
+    .nav-links a {
+        text-decoration: none;
+        font-weight: 500;
+        font-size: 16px;
+        color: var(--text, #222);
+        transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+        color: #007bff; /* blue hover effect */
+    }
+
+    .hero {
+      padding: clamp(40px, 6vw, 80px) var(--pad-x);
+      &__grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: clamp(24px, 4vw, 48px);
+        @media (min-width: 900px) { grid-template-columns: 1.15fr .85fr; }
+      }
+      &__visual { position: relative; }
+    }
+
+    .btn {
+      --btn-bg: linear-gradient(135deg, var(--brand), var(--brand-2));
+      &:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(124,92,255,.35); }
+    }
