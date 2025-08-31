@@ -10,6 +10,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@200..900&family=Lobster&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Roboto:ital,wght@0,100..900;1,100..900&family=Yesteryear&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <style>
 
@@ -138,6 +139,7 @@
              align-items: flex-start;
              justify-content: center;
              padding-top: 10vh;
+             padding-bottom: 40vh;
       }
 
        .hero__content {
@@ -147,13 +149,13 @@
        }
 
       .hero__title {
-        font-size: clamp(32px, 6vw, 72px);
+        font-size: clamp(32px, 8vw, 200px);
         line-height: 1.1;
-        letter-spacing: 0.05em;
+        letter-spacing: 0.01em;
         margin: 14px 0 12px;
         font-weight: 500;
         color: #ffffff;
-        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+        font-family: nunito;
       }
       .hero__title .accent {
         background: linear-gradient(135deg, var(--brand), var(--brand-2));
@@ -179,47 +181,56 @@
        }
 
                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                /* ------ DIAMOND PATTERN ------ */
-                           .diamond-pattern {
+        .diamond-pattern {
                 position: relative;
                 width: 100%;
                 height: 35vh;
                 overflow: hidden;
                 margin-top: 0;
-              }
+                margin-left: 10px;
+        }
 
-                 .diamond-row {
+        .diamond-row {
            display: flex;
            justify-content: space-between;
            align-items: center;
-           margin-bottom: -40px;
-           padding: 0 20px;
+           margin-bottom: -350px;
+           padding: 0 100px;
          }
 
          .diamond-row:nth-child(even) {
-           transform: translateX(60px);
+           transform: translateX(100px);
          }
 
          .diamond-row:nth-child(3) {
-           transform: translateX(30px);
+           transform: translateX(200px);
          }
 
-                                   .diamond {
-            width: 200px;
-            height: 200px;
-            background: linear-gradient(135deg, rgba(26, 31, 58, 0.8), rgba(42, 47, 74, 0.6));
+        .diamond {
+            width: 900px;
+            height: 300px;
+            background: linear-gradient(to bottom, #023de6, #0169eb);
             transform: rotate(45deg);
             margin: 0 -25px;
             border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 30px;
+            border-radius: 25px;
             box-shadow: 0 12px 60px rgba(0, 0, 0, 0.3);
             transition: all 0.3s ease;
-          }
+        }
 
         .diamond:hover {
           background: linear-gradient(135deg, rgba(26, 31, 58, 0.9), rgba(42, 47, 74, 0.8));
           transform: rotate(45deg) scale(1.05);
           box-shadow: 0 16px 60px rgba(0, 0, 0, 0.4);
         }
+
+        .diamond.blue {
+          background: linear-gradient(to bottom, #66ccff, #003366); /* sky blue → navy */
+        }
+
+        .diamond.orange {
+                background: linear-gradient(to bottom, #ff9966, #cc3300); /* orange → red */
+              }
 
                                    /* Responsive adjustments */
           @media (max-width: 768px) {
@@ -282,36 +293,27 @@
       </section>
 
              <!-- DIAMOND PATTERN -->
-       <div class="diamond-pattern">
+       <div class="diamond-layers">
          <div class="diamond-row">
-           <div class="diamond"></div>
-           <div class="diamond"></div>
-           <div class="diamond"></div>
-           <div class="diamond"></div>
-           <div class="diamond"></div>
-           <div class="diamond"></div>
-           <div class="diamond"></div>
-           <div class="diamond"></div>
+           <div class="diamond blue"></div>
+           <div class="diamond blue"></div>
+           <div class="diamond orange"></div>
+           <div class="diamond blue"></div>
+           <div class="diamond blue"></div>
          </div>
          <div class="diamond-row">
-           <div class="diamond"></div>
-           <div class="diamond"></div>
-           <div class="diamond"></div>
-           <div class="diamond"></div>
-           <div class="diamond"></div>
-           <div class="diamond"></div>
-           <div class="diamond"></div>
-           <div class="diamond"></div>
+           <div class="diamond blue"></div>
+           <div class="diamond blue"></div>
+           <div class="diamond blue"></div>
+           <div class="diamond orange"></div>
+           <div class="diamond blue"></div>
          </div>
          <div class="diamond-row">
-           <div class="diamond"></div>
-           <div class="diamond"></div>
-           <div class="diamond"></div>
-           <div class="diamond"></div>
-           <div class="diamond"></div>
-           <div class="diamond"></div>
-           <div class="diamond"></div>
-           <div class="diamond"></div>
+           <div class="diamond blue"></div>
+           <div class="diamond blue"></div>
+           <div class="diamond blue"></div>
+           <div class="diamond orange"></div>
+           <div class="diamond blue"></div>
          </div>
        </div>
 
